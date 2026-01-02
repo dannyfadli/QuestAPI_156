@@ -62,12 +62,10 @@ dependencies {
     implementation(libs.lifecycle.runtime.compose)
     implementation(libs.navigation.compose)
     implementation(libs.androidx.compose.foundation)
+    implementation(libs.androidx.compose.runtime)
+    implementation(libs.androidx.material3)
 
-
-
-
-
-
+    implementation("androidx.compose.material:material-icons-extended")
 
 
 
