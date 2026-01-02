@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">quest_api</string>
+    <string name="entry_siswa">Tambah Siswa</string>
+
 </resources>
