@@ -1,5 +1,6 @@
 package com.example.quest_api.api.service
 
+import com.example.quest_api.Model.Data.DataSiswa
 import retrofit2.http.Body
 import retrofit2.http.DELETE
 import retrofit2.http.GET
